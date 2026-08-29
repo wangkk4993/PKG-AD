@@ -1,0 +1,21 @@
+{
+  "train_ratio": 0.8,
+  "window_length": 64,
+  "stride": 1,
+  "rf_trees": 200,
+  "fusion": [0.3, 0.5, 0.2],
+  "tc_lambda": 1.0,
+  "importance_proportions": [0.20, 0.25, 0.25, 0.15, 0.15],
+  "importance_multipliers": [1.6, 1.2, 0.8, 0.4, 0.1],
+  "hidden_dim": 128,
+  "n_heads": 4,
+  "ff_dim": 512,
+  "n_encoder_layers": 2,
+  "dropout": 0.1,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "max_epochs": 200,
+  "patience": 8,
+  "rho": 0.995,
+  "kappa": 1.0
+}

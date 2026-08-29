@@ -1,0 +1,33 @@
+{
+  "window_length": 64,
+  "stride": 1,
+  "max_epochs": 200,
+  "device": null,
+  "surrogate_scenarios": [
+    {
+      "name": "illustrative_constant_bias",
+      "kind": "constant_bias",
+      "start": 256,
+      "duration": 192,
+      "feature_indices": [0, 1],
+      "magnitude": 0.10
+    },
+    {
+      "name": "illustrative_gradual_drift",
+      "kind": "gradual_drift",
+      "start": 640,
+      "duration": 192,
+      "feature_indices": [2, 3],
+      "magnitude": 0.12
+    },
+    {
+      "name": "illustrative_structured_false_data",
+      "kind": "structured_false_data",
+      "start": 1024,
+      "duration": 192,
+      "feature_indices": [0, 2, 4],
+      "magnitude": 0.10
+    }
+  ],
+  "note": "Illustrative workflow configuration only; not a dataset-specific configuration used for manuscript tables."
+}
